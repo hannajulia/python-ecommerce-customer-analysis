@@ -1,0 +1,9 @@
+Data Quality Issue,Count
+Missing Customer ID,135080
+Missing Description,1454
+Duplicate Rows,5268
+Cancelled Invoice Lines,9288
+Negative Quantity,10624
+Zero Quantity,0
+Negative Unit Price,2
+Zero Unit Price,2515

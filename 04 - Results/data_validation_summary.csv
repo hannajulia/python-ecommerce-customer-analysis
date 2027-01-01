@@ -1,0 +1,7 @@
+Validation Check,Remaining Issues,Status
+Duplicate Rows,0,Passed
+Cancelled Invoice Lines,0,Passed
+Non-positive Quantity,0,Passed
+Non-positive Unit Price,0,Passed
+Missing Descriptions,0,Passed
+Missing Customer IDs in Customer Dataset,0,Passed
